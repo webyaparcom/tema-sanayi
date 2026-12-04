@@ -12,7 +12,7 @@
   },
   "category": "page",
   "description": "Kompakt sayfa başlık ve hero banner modülü. Küçük font boyutu ile modern minimalist tasarım sunar. 7 farklı projede kullanılır: ajans, mobil uygulamalar, kargo, kurumsal, ambalaj, inşaat ve sağlık sektörlerinde. Kurumsal sayfalara özel kategori sistemi, aktif menü renklendirme ve responsive header yapısı içerir.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "icon": "web",
   "veri": {
     "statik": true,

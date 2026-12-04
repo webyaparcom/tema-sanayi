@@ -51,7 +51,7 @@
       "category": "contact",
       "id": "t7ct01",
       "desing": {
-        "color": "var(--mx-site-text, #111318)",
+        "color": "var(--mx-site-text, #1b1b1b)",
         "name": {
           "tr": "Bize ulaşın",
           "en": "Contact us",
@@ -278,7 +278,7 @@
       "icon": "contrast",
       "desing": {
         "img": "sanayi-uretim-hatti.webp",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "name": {
           "tr": "Tasarımdan teslime tek çatı",
           "en": "Design to delivery under one roof",
@@ -596,7 +596,7 @@
     {
       "name": "Üst Nokta — küçük harfli minimal menü, nokta işaret",
       "desing": {
-        "color": "var(--mx-site-text, #111318)",
+        "color": "var(--mx-site-text, #1b1b1b)",
         "logo": "logo.png",
         "height": "84px",
         "background-color": "var(--mx-site-bg, #ffffff)",
@@ -623,7 +623,8 @@
         "vurguBg": "var(--mx-site-primary, #2563eb)",
         "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
         "logoH": "36px",
-        "bgcolor": "var(--mx-site-bg, #ffffff)"
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "logoimg": ""
       },
       "category": "menu",
       "description": "Light gri background navigasyon menüsü. Logo, sayfa linkleri ve 100px yükseklikte modern header tasarımı sunar. 6 farklı projede kullanılır: mobil ajans, üretim, sağlık, medya, inşaat ve profesyonel hizmet firmalarında. Sticky header, hover efektleri ve responsive mobil menü geçişi içerir.",
@@ -647,8 +648,8 @@
     {
       "name": "Alt Merkez — ortalı tek eksen, noktalı satır gezinme",
       "desing": {
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
-        "color": "var(--mx-site-text, #111318)",
+        "bgcolor": "var(--mx-site-surface-2, #f1f1ee)",
+        "color": "var(--mx-site-text, #1b1b1b)",
         "showlang": true,
         "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
         "minimal_design": true,
@@ -862,7 +863,7 @@
       "name": "Değer Tablo — ikon · başlık · açıklama satır tablosu",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "titlecolor": "var(--mx-site-text, #1b1b1b)",
         "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
@@ -1070,7 +1071,7 @@
       "name": "Zaman Takvim Yaprağı — koparılan takvim sayfaları",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "cardbg": "var(--mx-site-surface, #ffffff)",
         "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
@@ -1269,7 +1270,7 @@
       "local": "body",
       "desing": {
         "img": "sanayi-makine-1.webp",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "name": {
           "tr": "Dört seri, tek kalite anlayışı",
           "en": "Four series, one quality approach",
@@ -2268,7 +2269,7 @@
       "local": "body",
       "desing": {
         "img": "sanayi-uretim-hatti.webp",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "name": {
           "tr": "Tasarımdan teste tek çatı",
           "en": "From design to test under one roof",
@@ -2959,7 +2960,7 @@
       "local": "body",
       "desing": {
         "img": "sanayi-belge-1.webp",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "name": {
           "tr": "CE işareti ve ISO sistemleri",
           "en": "CE marking and ISO systems",
@@ -3048,7 +3049,7 @@
       "name": "Değer Tablo — ikon · başlık · açıklama satır tablosu",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "titlecolor": "var(--mx-site-text, #1b1b1b)",
         "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
@@ -4465,7 +4466,7 @@
       "local": "body",
       "desing": {
         "img": "sanayi-makine-3.webp",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "name": {
           "tr": "Katalog ve teknik föyler",
           "en": "Catalogue and data sheets",
@@ -5325,7 +5326,7 @@
       "local": "body",
       "desing": {
         "img": "sanayi-ekip-saha.webp",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "name": {
           "tr": "Orvak Makina ekibine katılın",
           "en": "Join the Orvak Makina team",
@@ -5414,7 +5415,7 @@
       "name": "Değer Tablo — ikon · başlık · açıklama satır tablosu",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "titlecolor": "var(--mx-site-text, #1b1b1b)",
         "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
@@ -5528,7 +5529,7 @@
       "name": "Değer Tablo — ikon · başlık · açıklama satır tablosu",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "titlecolor": "var(--mx-site-text, #1b1b1b)",
         "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
@@ -5709,7 +5710,7 @@
       "name": "Zaman Takvim Yaprağı — koparılan takvim sayfaları",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "cardbg": "var(--mx-site-surface, #ffffff)",
         "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
@@ -5841,7 +5842,7 @@
       "local": "body",
       "desing": {
         "img": "sanayi-ekip-saha.webp",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "name": {
           "tr": "Orvak Makina",
           "en": "Orvak Makina",
@@ -5930,7 +5931,7 @@
       "name": "Zaman Takvim Yaprağı — koparılan takvim sayfaları",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "cardbg": "var(--mx-site-surface, #ffffff)",
         "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
@@ -6074,7 +6075,7 @@
       "name": "Sayfa Editoryal — ortalı başlık, çip menü, dar okuma sütunu",
       "desing": {
         "bgcolor": "var(--mx-site-bg, #ffffff)",
-        "color": "var(--mx-site-text, #111318)",
+        "color": "var(--mx-site-text, #1b1b1b)",
         "height": "200",
         "opacity": "0.5",
         "font-size": "32",
